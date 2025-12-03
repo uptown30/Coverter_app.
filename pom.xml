@@ -1,0 +1,25 @@
+
+    package com.converter;
+
+    public class MainApp {
+    public static void main(String[] args) {
+
+    CurrencyConverter currency = new CurrencyConverter();
+    TemperatureConverter temperature = new TemperatureConverter();
+    LengthConverter length = new LengthConverter();
+
+    // Nothing executed here yet — ready for integration with UI or CLI.
+    }
+    }
+    package com.converter;
+
+    public class MainApp {
+    public static void main(String[] args) {
+
+    CurrencyConverter currency = new CurrencyConverter();
+    TemperatureConverter temperature = new TemperatureConverter();
+    LengthConverter length = new LengthConverter();
+
+    // Nothing executed here yet — ready for integration with UI or CLI.
+    }
+    }
